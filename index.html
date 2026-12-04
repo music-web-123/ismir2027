@@ -19,6 +19,15 @@
     .brand-logo{display:block;width:154px;height:auto;max-height:86px;object-fit:contain;}
     .navlinks{display:flex;align-items:center;gap:30px;font-size:.89rem;font-weight:600;}
     .navlinks a{text-decoration:none;color:#e6eeec;}.navlinks a:hover{color:var(--mint);}
+    /* About submenu: accessible on hover and keyboard focus. */
+    .nav-dropdown{position:relative;display:flex;align-items:center;align-self:stretch;}
+    .nav-dropdown>a{display:flex;align-items:center;gap:7px;}
+    .nav-dropdown>a::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);}
+    .nav-submenu{display:none;position:absolute;left:-14px;top:calc(50% + 17px);min-width:190px;padding:8px;background:var(--navy);border:1px solid #ffffff35;border-radius:7px;box-shadow:0 12px 25px #0003;z-index:10;}
+    .nav-submenu a{display:block;white-space:nowrap;padding:10px 11px;border-radius:4px;}
+    .nav-submenu a:hover,.nav-submenu a:focus-visible{background:#ffffff18;}
+    .nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{display:block;}
+    @media(max-width:800px){.nav-dropdown{display:none;}}
     .navlinks .nav-pill{border:1px solid #baf2d873;border-radius:100px;padding:9px 17px;color:var(--mint);}
     .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;}
     .hero:before{content:"";position:absolute;right:-150px;top:-160px;width:750px;height:750px;border-radius:50%;background:radial-gradient(circle,#39646a64 0%,#101b2900 65%);pointer-events:none;}
@@ -75,7 +84,7 @@
     <div class="container nav">
       <a class="brand" href="#top" aria-label="ISMIR 2027 home"><img class="brand-logo" src="ismir2027-logo.png?v=5" alt="ISMIR 2027 London, UK logo" width="154" height="86"></a>
       <nav class="navlinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#dates">Important Dates</a><a href="call-for-papers.html">Call for Papers</a><a href="#sponsorship">Sponsorship</a><a href="#updates">Updates</a><a href="https://ismir.net/" target="_blank" rel="noopener noreferrer" class="nav-pill">ISMIR Society ↗</a>
+        <div class="nav-dropdown"><a href="#about">About</a><div class="nav-submenu"><a href="code-of-conduct.html">Code of Conduct</a></div></div><a href="#dates">Important Dates</a><a href="call-for-papers.html">Call for Papers</a><a href="#sponsorship">Sponsorship</a><a href="#updates">Updates</a><a href="https://ismir.net/" target="_blank" rel="noopener noreferrer" class="nav-pill">ISMIR Society ↗</a>
       </nav>
     </div>
   </header>
@@ -160,7 +169,7 @@
   <footer>
     <div class="container footer-grid">
       <div><a class="brand" style="font-size:1.22rem;color:#fff" href="#top">ISMIR <span style="color:var(--mint)">2027</span></a><p>6–10 September 2027 · London, United Kingdom</p><p class="smallprint">© 2027 ISMIR 2027. </p></div>
-      <div class="footer-links"><a href="https://ismir.net/" target="_blank" rel="noopener noreferrer">ISMIR Society</a><a href="https://ismir.net/conferences/" target="_blank" rel="noopener noreferrer">Past Conferences</a><a href="https://ismir.net/ismir/hosting-an-ismir/" target="_blank" rel="noopener noreferrer">About ISMIR Conferences</a></div>
+      <div class="footer-links"><a href="code-of-conduct.html">Code of Conduct</a><a href="https://ismir.net/" target="_blank" rel="noopener noreferrer">ISMIR Society</a><a href="https://ismir.net/conferences/" target="_blank" rel="noopener noreferrer">Past Conferences</a><a href="https://ismir.net/ismir/hosting-an-ismir/" target="_blank" rel="noopener noreferrer">About ISMIR Conferences</a></div>
     </div>
   </footer>
 </body>

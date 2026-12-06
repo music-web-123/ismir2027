@@ -5,8 +5,13 @@
 <style>
 :root{--navy:#101b29;--ink:#15283b;--mint:#baf2d8;--muted:#536371;--line:#dce1de}*{box-sizing:border-box}
 body{margin:0;color:var(--ink);background:#fff;font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:#126858;text-underline-offset:3px}a:focus-visible{outline:3px solid #ff907c;outline-offset:3px}.wrap{width:min(980px,calc(100% - 48px));margin-inline:auto}
-header{background:var(--navy);color:#fff}.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand img{display:block;width:128px;max-height:72px;height:auto}.nav{display:flex;gap:24px;font-size:.91rem;font-weight:600}.nav a{color:#eaf5f1;text-decoration:none}.nav a:hover{color:var(--mint)}
+a{color:#126858;text-underline-offset:3px}a:focus-visible{outline:3px solid #ff907c;outline-offset:3px}.wrap{width:min(1140px,calc(100% - 48px));margin-inline:auto}
+header{background:var(--navy);color:#fff}.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand img{display:block;width:128px;max-height:72px;height:auto}.nav{display:flex;align-items:center;gap:24px;font-size:.89rem;font-weight:600;flex-wrap:wrap}.nav a{color:#eaf5f1;text-decoration:none}.nav a:hover{color:var(--mint)}
+.nav .nav-pill{border:1px solid #baf2d873;border-radius:100px;padding:9px 17px;color:var(--mint);white-space:nowrap}
+.nav-dropdown{position:relative;display:flex;align-items:center;align-self:stretch}.nav-dropdown>a{display:flex;align-items:center;gap:7px}.nav-dropdown>a:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.nav-submenu{display:none;position:absolute;top:100%;left:0;min-width:190px;background:#15283b;border:1px solid #ffffff2b;border-radius:5px;box-shadow:0 12px 25px #0005;z-index:10;padding:7px}.nav-submenu a{display:block;padding:10px 12px;white-space:nowrap}.nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{display:block}
+@media(max-width:1050px){.header-inner{flex-wrap:wrap;padding:14px 0}.nav{gap:16px}}
+@media(max-width:700px){.header-inner{align-items:flex-start}.nav{width:100%;gap:12px 18px}.nav-dropdown{align-self:auto}.nav-submenu{top:100%}}
 .page-title{background:#f7f5ef;border-bottom:1px solid var(--line);padding:48px 0 42px}.page-title .overline{font-size:.75rem;letter-spacing:.15em;font-weight:800;text-transform:uppercase;color:#457c70;margin-bottom:9px}.page-title h1{font-size:clamp(2.5rem,5vw,3.8rem);line-height:1.12;letter-spacing:-.055em;margin:0}
 main article{padding:45px 0 85px;max-width:900px}article p{margin:0 0 15px;color:#465765}article section{margin:0 0 40px}article h2{font-size:1.65rem;line-height:1.25;letter-spacing:-.035em;margin:0 0 18px;padding-bottom:9px;border-bottom:1px solid var(--line)}article ul{margin:12px 0 18px;padding-left:23px}article li{margin:0 0 10px;color:#465765}.pending{font-size:.88rem;background:#f7f5ef;border-left:3px solid #c7b996;padding:12px 15px;margin:16px 0;color:#475968}
 footer{background:var(--navy);color:#cbd5d8;padding:28px 0;font-size:.85rem}footer a{color:#d8f6e9}footer .wrap{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap}
@@ -14,7 +19,7 @@ footer{background:var(--navy);color:#cbd5d8;padding:28px 0;font-size:.85rem}foot
 
 article section h3{font-size:1.1rem;margin:22px 0 14px;color:var(--ink)}
 </style></head><body>
-<header><div class="wrap header-inner"><a aria-label="ISMIR 2027 Home" class="brand" href="index.html"><img alt="ISMIR 2027 London logo" src="ismir2027-logo.png"/></a><nav aria-label="Main navigation" class="nav"><a href="index.html">Home</a></nav></div></header>
+<header><div class="wrap header-inner"><a aria-label="ISMIR 2027 Home" class="brand" href="index.html"><img alt="ISMIR 2027 London logo" src="ismir2027-logo.png"/></a><nav aria-label="Main navigation" class="nav"><div class="nav-dropdown"><a href="index.html#about">About</a><div class="nav-submenu"><a href="code-of-conduct.html" aria-current="page">Code of Conduct</a></div></div><a href="index.html#dates">Important Dates</a><a href="call-for-papers.html">Call for Papers</a><a href="index.html#sponsorship">Sponsorship</a><a href="index.html#updates">Updates</a><a href="https://ismir.net/" target="_blank" rel="noopener noreferrer" class="nav-pill">ISMIR Society ↗</a></nav></div></header>
 <div class="page-title"><div class="wrap"><div class="overline">ISMIR 2027 · London</div><h1>Code of Conduct</h1></div></div>
 <main><article class="wrap">
 <p>ISMIR 2027 is committed to providing a harassment-free experience for everyone. All attendees, speakers, sponsors, and volunteers at our conference are required to agree with the following Code of Conduct. Organizers will enforce this code throughout the event. We expect cooperation from all participants to help ensure a safe environment for everybody.</p>

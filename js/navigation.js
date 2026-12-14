@@ -16,10 +16,6 @@
       {label:'Keynote Speakers',href:'keynotes.html'},
       {label:'Accepted Papers',href:'accepted-papers.html'}
     ]},
-    {label:'Author & Presenter Information',visible:true,items:[
-      {label:'Author Guidelines',href:'author-guidelines.html'},
-      {label:'Presenter Information',href:'presenter-information.html'}
-    ]},
     {label:'Calls',visible:true,items:[
       {label:'Call for Papers',href:'call-for-papers.html'},
       {label:'Call for Tutorials',href:'call-for-tutorials.html'}
@@ -31,7 +27,9 @@
       {label:'Registration',href:'registration.html'},
       {label:'Venue & Travel',href:'venue-travel.html'},
       {label:'Accommodation',href:'accommodation.html'},
-      {label:'Visa Information',href:'visa.html'}
+      {label:'Visa Information',href:'visa.html'},
+      {label:'Author Guidelines',href:'author-guidelines.html'},
+      {label:'Presenter Information',href:'presenter-information.html'}
     ]},
     {label:'Sponsors',visible:true,items:[
       {label:'Sponsorship Opportunities',href:'index.html#sponsorship'},

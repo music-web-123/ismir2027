@@ -7,7 +7,7 @@
     {label:'Home',href:'index.html',visible:true},
     {label:'About',visible:true,items:[
       {label:'About the Conference',href:'index.html#about'},
-      {label:'Important Dates',href:'index.html#dates'},
+      {label:'Important Dates',href:'important-dates.html'},
       {label:'Organising Committee',href:'organising-committee.html'},
       {label:'Code of Conduct',href:'code-of-conduct.html'}
     ]},

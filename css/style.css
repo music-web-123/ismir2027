@@ -334,3 +334,42 @@ body.page-placeholder main{flex:1;display:flex;align-items:center;justify-conten
 .placeholder-home{display:inline-flex;align-items:center;justify-content:center;background:#101b29;color:white;text-decoration:none;padding:12px 21px;border-radius:5px;font-weight:700}
 .placeholder-home:hover{background:#213b50}
 .placeholder-footer{background:#101b29;color:#cbd5d8;padding:25px 24px;font-size:.85rem;text-align:center}
+
+/* ================================================================
+   ISMIR 2027: reusable content-page template (page-content).
+   Applies ONLY to pages whose <body> has class="page-content".
+   Existing homepage, CfP, mentoring, conduct and placeholders unchanged.
+   ================================================================ */
+body.page-content{background:#fff;color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body.page-content .content-wrap{width:min(980px,calc(100% - 48px));margin-inline:auto}
+body.page-content a{color:#126858;text-underline-offset:3px}
+body.page-content a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+body.page-content .page-title{background:var(--paper);border-bottom:1px solid var(--line);padding:48px 0 42px}
+body.page-content .page-title .overline{font-size:.75rem;letter-spacing:.15em;font-weight:800;text-transform:uppercase;color:#457c70;margin:0 0 9px}
+body.page-content .page-title h1{font-size:clamp(2.5rem,5vw,3.8rem);line-height:1.12;letter-spacing:-.055em;margin:0 0 14px}
+body.page-content .page-title h1:last-child{margin-bottom:0}
+body.page-content .page-title p{color:var(--muted);margin:0}
+body.page-content main article.content-wrap{max-width:900px;padding:48px 0 85px}
+body.page-content main article>p{margin:0 0 25px;color:#465765}
+body.page-content main article section{padding:0;margin:0 0 43px}
+body.page-content main article section h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.035em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+body.page-content main article section h3{font-size:1.08rem;margin:22px 0 8px}
+body.page-content main article p{margin:0 0 14px;color:#465765}
+body.page-content main article ul,body.page-content main article ol{margin:12px 0 22px;padding-left:23px}
+body.page-content main article li{padding-left:3px;margin-bottom:9px;color:#465765}
+body.page-content main article li strong{color:var(--ink)}
+body.page-content main article li::marker{color:#267865}
+body.page-content main article .date-list li{margin-bottom:6px}
+body.page-content main article .content-notice{background:#ebf6ef;border-left:4px solid #3a927b;padding:18px 22px;border-radius:3px;margin:0 0 28px}
+body.page-content main article .content-notice p:last-child{margin-bottom:0}
+body.page-content main article .content-button{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:700}
+body.page-content main article .content-button:hover{background:#213b50}
+body.page-content footer{background:var(--navy);color:#cbd5d8;padding:28px 0;font-size:.85rem}
+body.page-content footer a{color:#d8f6e9}
+body.page-content footer .content-wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:600px){
+  body.page-content .content-wrap{width:calc(100% - 34px)}
+  body.page-content .page-title{padding:36px 0}
+  body.page-content main article.content-wrap{padding-top:34px}
+  body.page-content main article section h2{font-size:1.5rem}
+}
